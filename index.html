@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Meu Pet</title>
+<style>
+body.pet_page{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    background:#232333;
+    font-family:Arial, sans-serif;
+    min-height:100vh;
+}
+h1{
+    color:#eaeaea;
+    margin-bottom:30px;
+}
+.card{
+    background:#2B2C40;
+    color:#ddd;
+    max-width:600px;
+    padding:30px;
+    border-radius:6px;
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+    text-align:center;
+}
+.card h2{
+    margin-bottom:15px;
+    color:#fff;
+}
+.card p{
+    text-align:justify;
+    line-height:1.6;
+}
+.card img{
+    margin-top:20px;
+    width:250px;
+    border-radius:6px;
+}
+.card{
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.card:hover{
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 18px 45px rgba(0,0,0,.6);
+}
+</style>
+</head>
+
+<body class="pet_page">
+    <h1>Animal de estimação</h1>
+
+    <div class="card">
+        <h2>Thor</h2>
+        <p>
+            Thor é um cachorro muito brincalhão e protetor. Gosta de correr pelo quintal
+            e nunca perde a chance de ganhar um carinho.
+        </p>
+        <p>
+            Apesar de energético, é extremamente dócil e se dá bem com todos da casa.
+        </p>
+        <img src="thor.jpg" alt="Foto do Thor">
+    </div>
+</body>
+</html>
